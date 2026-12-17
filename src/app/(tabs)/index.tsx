@@ -30,7 +30,7 @@ export default function Accueil() {
         </Pressable>
       </Link>
 
-      <Link href="/(tabs)/activite?filtre=disponibles" asChild>
+      <Link href="/(tabs)/activite?categorie=Atelier&disponibles=1" asChild>
         <Pressable style={styles.bouton}>
           <Text style={styles.boutonTexte}>Ateliers disponibles →</Text>
         </Pressable>
